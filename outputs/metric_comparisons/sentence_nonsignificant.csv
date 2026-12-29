@@ -1,0 +1,6 @@
+﻿family,model,count,metrics
+qwen,qwen3:32b,3,"I-Index, English Span Length, Single-Word Span Ratio"
+llama,llama3:70b,2,"English Span Length, Single-Word Span Ratio"
+gpt,gpt-6-luna,2,"English Span Length, Single-Word Span Ratio"
+deepseek,deepseek-llm:67b,1,Span Entropy
+gemma,gemma3:27b,0,

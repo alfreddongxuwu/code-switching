@@ -1,0 +1,6 @@
+﻿family,model,count,metrics
+qwen,qwen3:32b,4,"M-Index, Burstiness, Span Entropy, English Span Length"
+llama,llama3:70b,3,"Burstiness, English Span Length, Single-Word Span Ratio"
+gpt,gpt-6-luna,3,"M-Index, I-Index, Single-Word Span Ratio"
+deepseek,deepseek-llm:67b,2,"I-Index, Span Entropy"
+gemma,gemma3:27b,0,

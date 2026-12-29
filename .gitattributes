@@ -1,0 +1,20 @@
+# Keep corpus bytes stable for checksums and reproducible sampling.
+*.csv -text
+*.pdf binary
+*.jsonl text eol=lf
+*.py text eol=lf
+*.R text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.txt text eol=lf
+*.sbatch text eol=lf
+*.sha256 text eol=lf
+
+# Preserve exact bytes of experiment metadata and checksummed artifacts.
+/configs/** -text
+/outputs/** -text
+
+# The analysis exports use CSV and Windows line endings. Preserve their bytes.
+/outputs/analysis_input_audit/** whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+/outputs/metric_comparisons/** whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
